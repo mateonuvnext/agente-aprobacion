@@ -1,0 +1,9 @@
+[project]
+name = "agente-aprobacion"
+version = "0.1.0"
+description = "Agente con LangGraph que propone acciones y se detiene hasta que una persona las aprueba."
+requires-python = ">=3.11"
+dependencies = ["langgraph>=0.2"]
+
+[tool.uv]
+package = false
