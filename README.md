@@ -46,7 +46,7 @@ flowchart LR
     O[Observar<br/>siguiente lectura] --> P{¿Fuera<br/>de límite?}
     P -->|no| O
     P -->|sí| Q[Proponer<br/>revisar sensor]
-    Q --> C[/Compuerta humana<br/>interrupt()/]
+    Q --> C["Compuerta humana<br/>interrupt()"]
     C -->|aprobar| E[Ejecutar<br/>simulado]
     C -->|rechazar| D[Descartar]
     E --> O
